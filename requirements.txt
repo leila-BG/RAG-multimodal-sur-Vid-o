@@ -1,8 +1,12 @@
 streamlit
 torch
+torchvision
 open-clip-torch
 chromadb
 langchain-chroma
 opencv-python-headless
 pillow
 numpy
+transformers
+sentencepiece
+protobuf

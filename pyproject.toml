@@ -1,12 +1,13 @@
 [project]
 name = "videorag"
 version = "0.1.0"
-description = "Add your description here"
+description = "VideoRAG - Recherche intelligente dans les vidéos avec SigLIP2, ChromaDB et Whisper"
 readme = "README.md"
 authors = [
     { name = "leila-BG", email = "leilabougatefmaster@gmail.com" }
 ]
 requires-python = ">=3.12"
+
 dependencies = [
     "chromadb>=1.5.9",
     "langchain-chroma>=1.2.0",
