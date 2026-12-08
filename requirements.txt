@@ -1,0 +1,8 @@
+streamlit
+torch
+open-clip-torch
+chromadb
+langchain-chroma
+opencv-python-headless
+pillow
+numpy
